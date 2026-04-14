@@ -1,0 +1,8 @@
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\bin\Debug\LatihanClassDanObject_6496.exe.config
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\bin\Debug\LatihanClassDanObject_6496.exe
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\bin\Debug\LatihanClassDanObject_6496.pdb
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\obj\Debug\LatihanClassDanObject_6496.csproj.AssemblyReference.cache
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\obj\Debug\LatihanClassDanObject_6496.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\obj\Debug\LatihanClassDanObject_6496.csproj.CoreCompileInputs.cache
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\obj\Debug\LatihanClassDanObject_6496.exe
+D:\25.11.6496\LatihanClassDanObject_6496\LatihanClassDanObject_6496\obj\Debug\LatihanClassDanObject_6496.pdb
